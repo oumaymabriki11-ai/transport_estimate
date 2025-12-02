@@ -1,0 +1,9 @@
+{
+    "transports": [
+      { "type": "Voiture", "fuelConsumptionPerKm": 0.07, "avgSpeed": 45, "pricePerKm": 0.35 },
+      { "type": "Moto", "fuelConsumptionPerKm": 0.03, "avgSpeed": 50, "pricePerKm": 0.2 },
+      { "type": "Bus", "fuelConsumptionPerKm": 0, "avgSpeed": 35, "pricePerKm": 0.5 }
+    ],
+    "routes": []
+  }
+  
